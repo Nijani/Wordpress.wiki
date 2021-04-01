@@ -9,3 +9,13 @@ https://www.youtube.com/watch?v=AJI-ZMD7qWE&list=RDCMUCpWT_QfKk7BJIpn709YgsYA&st
 Plugin: UpdraftPlus - Backup/Restore
 Linked to MldCrd google drive
 
+//ChatBot feature
+Add "Crisp"
+-get msgs inside Crisp plugin
+-add profile to the customer care
+-find the guest and location
+-'magic browsing' for seeing user's view and help on screen like sharing
+-"triggers" for send message when new user comes
+-'availability' duration
+
+
